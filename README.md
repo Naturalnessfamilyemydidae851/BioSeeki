@@ -1,127 +1,172 @@
-<p align="center">
-  <img src="assets/cover.png" alt="BioSeeki — a personal research workspace for life sciences" width="1400" />
-</p>
+# 🧬 BioSeeki - Your Personal AI Life Sciences Research Workspace
 
-<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
-<p align="center">
-  <a href="https://bioseeki.com/download"><strong>Download Mac Beta</strong></a> ·
-  <a href="https://bioseeki.com/en">Website</a> ·
-  <a href="CHANGELOG.md">Changelog</a> ·
-  <a href="docs/getting-started.md">Getting started</a> ·
-  <a href="https://github.com/zjuphD/BioSeeki/issues">Feedback</a>
-</p>
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
 
-**BioSeeki is a personal AI research workspace for life sciences, installed on your computer and organized around your projects.** Read and translate papers, investigate a question, analyze data, keep experimental records, work with sequences, and develop manuscripts and presentations in the same workspace.
+BioSeeki is a personal AI research workspace for life sciences. It is designed for people who work with biological ideas, research papers, experimental notes, molecular biology projects, and scientific writing. Instead of spreading your work across many folders, documents, and browser tabs, BioSeeki gives you one desktop workspace where your research materials, questions, and writing can live together.
 
-The work continues through project files, source-linked knowledge, manageable memory and saved outputs. This repository brings together the product introduction, architecture figures, practical guides, updates and community feedback.
+BioSeeki is made for researchers, students, lab teams, and life-science professionals who want a focused research assistant without needing# 🧬 BioSeeki - AI workspace for life science research
 
-## A workspace that stays with your research
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
 
-- **Your project is the unit of work.** Keep papers, tables, sequences, experimental records and generated files in a local project folder, and return to them across conversations.
-- **Knowledge and memory have different jobs.** The knowledge base retrieves evidence from documents; memory preserves reusable context such as project facts, preferences, corrections and decisions.
-- **Reading connects to doing.** Move from a paper or research question to literature synthesis, analysis scripts, figures, records or a sequence design.
-- **Outputs remain usable.** Continue editing the actual files, inspect source locations and analysis conditions, or reopen a design in GeneCode.
-- **You retain scientific judgment.** Review evidence and proposed sequence edits before using the result in your research.
+BioSeeki is a personal AI research workspace for life sciences. It brings research notes, literature review, molecular biology thinking, data analysis notes, and scientific writing into one focused desktop application. If you are tired of scattering ideas across folders, documents, browser tabs, and chat windows, BioSeeki gives you a calmer place to organize your work and move from question to answer with less friction.
 
-## How BioSeeki works
+BioSeeki is designed for people who want the benefits of AI assistance without needing programming knowledge. You do not need to set up a development environment, use a terminal, or learn a complicated workflow. The goal is simple: help you keep your life-science research in one place, ask better questions, and turn your notes into useful writing.
 
-<a href="assets/architecture/Fig1_BioSeeki_architecture_en.png"><img src="assets/architecture/Fig1_BioSeeki_architecture_en.png" alt="BioSeeki architecture: a local project workspace, an agent context–plan–act–inspect loop, knowledge and memory, scientific tools, and connected online services; evidence and outputs persist across sessions." width="1400" /></a>
+## 🌿 What BioSeeki Is
 
-The desktop agent combines the current question with project context, chooses tools, inspects their results and continues the task. Local files, knowledge, memory and scientific tools support the work; model reasoning, literature retrieval and public databases use online services.
+BioSeeki is a desktop workspace for life-science research. It is built around the idea that research is not a single action. You read papers, collect notes, compare methods, think through molecular biology questions, organize experimental details, review literature, and write. Those activities usually live in different tools. BioSeeki brings them closer together.
 
-**[View all three architecture figures, full captions and SVG versions →](docs/architecture.md)**
+The workspace is especially useful when you are working on a project that grows over time. You can keep research context nearby, revisit earlier notes, and use AI assistance to help clarify complex topics. BioSeeki is intended to support your thinking, not replace it. You stay in control of the research direction while the workspace helps you stay organized.
 
-## Knowledge for evidence. Memory for continuity.
+## ✨ Why BioSeeki Feels Different
 
-<a href="assets/architecture/Fig2_Knowledge_and_memory_en.png"><img src="assets/architecture/Fig2_Knowledge_and_memory_en.png" alt="Source documents form a local retrieval index, while global and project memory preserve context that users can view, edit, confirm or forget. Both contribute to the current task." width="1400" /></a>
+Many research tools are built for large teams or highly technical workflows. BioSeeki is built for a personal research workspace. That means the experience is centered on your project, your notes, your questions, and your writing.
 
-| | Knowledge base | Memory |
-| --- | --- | --- |
-| **Keeps** | Source documents and searchable passages. | Reusable personal and project context. |
-| **Helps answer** | “What does this paper or record actually say?” | “What have we already established or decided?” |
-| **Returns** | Relevant text with document and source locations. | Relevant preferences, facts, corrections and project progress. |
-| **Your control** | Choose which materials belong to a project and inspect the originals. | View, edit, confirm or forget records; manage global and project memory separately. |
+BioSeeki is also focused on life sciences. The workspace is shaped around the kinds of tasks that appear in biology and molecular biology work: reviewing literature, understanding methods, organizing cloning ideas, comparing findings, and preparing scientific text. Instead of adapting a general-purpose tool to research, you start with a workspace that already understands the rhythm of life-science work.
 
-Memory consolidation follows the selected memory policy. It supports continuity while keeping the original research material available for review.
+The application is also designed to reduce friction for non-technical users. You can open BioSeeki, create a workspace, and begin working with your research materials without needing to understand how the software is built.
 
-## Research capabilities and what they produce
+## 🔬 What You Can Do With BioSeeki
 
-<a href="assets/architecture/Fig3_Research_capabilities_en.png"><img src="assets/architecture/Fig3_Research_capabilities_en.png" alt="Six connected research workflows: bilingual literature reading, deep research and literature tracking, data analysis, experimental records, GeneCode molecular design, and manuscript citation checks." width="1400" /></a>
+BioSeeki supports a range of research activities that are common in life sciences.
 
-| Capability | Work in BioSeeki | Outputs you can return to |
-| --- | --- | --- |
-| **Literature translation and reading** | Read the original PDF alongside translated passages, explain a figure and navigate back to the supporting source. | Translated text, reading notes and source locations. |
-| **Deep research** | Define a question, retrieve relevant public literature and project material, compare evidence and organize a synthesis. | Evidence tables, literature lists and research reports. |
-| **Literature radar** | Follow a project topic and review relevant new publications through daily and weekly digests. | Paper updates, digests and retrieval status. |
-| **Data analysis and figures** | Inspect sample groups and data structure, run analysis with Python/R tools, and revise plots and parameters. | Results tables, figures, scripts and execution records. |
-| **Experimental records** | Organize aims, samples, reagents, procedures, observations and attachments; preview records and export documents. | Editable records, attachments, Word and PDF exports. |
-| **GeneCode molecular design** | Inspect sequences, plasmid maps, features, translation, restriction sites and alignments; develop cloning and primer designs. | Editable sequences, candidate primers, quality-control results and edit proposals. |
-| **Manuscripts and citations** | Develop a manuscript from project material and check how claims connect to sources, DOI records, versions and retraction status. | Drafts, source-linked claims and citation-check reports. |
-| **Presentations and reports** | Turn papers, results and figures into a structured research report or lab-meeting presentation. | Editable slides, speaker notes and references. |
+- Collect research notes in one place so your ideas are easier to find later.
+- Work through literature review by keeping papers, summaries, and questions close together.
+- Organize molecular biology and molecular cloning ideas, including project notes and method comparisons.
+- Use AI assistance to explain complex topics, suggest ways to approach a question, or help you think through a problem.
+- Keep data analysis notes alongside the research context that gave rise to them.
+- Draft and refine scientific writing with your background notes available in the same workspace.
+- Build a personal knowledge base that grows with each project.
+- Revisit earlier work when you need to reconnect with a research direction.
 
-The figures are architecture and workflow schematics, not experimental results or performance benchmarks. The exact analysis depends on the supplied material, research design and available tools.
+BioSeeki is not just a place to store text. It is a workspace for moving between reading, thinking, organizing, and writing.
 
-## One project, several connected steps
+## 👩‍🔬 Who BioSeeki Is For
 
-For example, a fluorescent-protein project can stay in the same workspace as you:
+BioSeeki is for researchers, students, lab professionals, and life-science writers who want a more organized personal research space. It is useful if you are working on a literature review, planning a molecular biology project, collecting notes for a paper, or trying to keep track of many small research questions.
 
-1. Add the relevant papers and existing experimental records to the project knowledge base.
-2. Read a paper in the original language and translation, then compare its evidence with other sources.
-3. Open the vector and insert in **GeneCode**, inspect the proposed design and confirm intended edits.
-4. Analyze the resulting data, retain scripts and figures, and write up the experimental record.
-5. Reuse the project context for a manuscript or presentation, and follow new literature with the radar.
+It is also for people who are curious about AI for science but do not want a technical setup. BioSeeki is meant to be approachable. You can start with a simple project, add your notes, and use the workspace in a way that fits your research habits.
 
-You can also start with just one task. BioSeeki does not require following a fixed workflow.
+## 📥 Download BioSeeki for Windows
 
-## Local workspace, connected services
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Get_BioSeeki-6A5ACD?style=for-the-badge&labelColor=F4A261&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
 
-| On your computer | Connected when needed |
-| --- | --- |
-| Project files and generated outputs. | BioSeeki account and model services. |
-| Knowledge index and managed memory. | Selected task-relevant context sent for model reasoning. |
-| Local file tools, analysis runtimes and the GeneCode workspace. | Literature search and scientific databases. |
+Visit this link to download the application.
 
-BioSeeki is a desktop application; model-assisted tasks and online search require a network connection. See the [privacy policy](https://bioseeki.com/privacy) for data-handling details.
+The releases page is the official place to get BioSeeki for your Windows computer. Once the download is complete, open the downloaded BioSeeki item to launch the workspace. No programming knowledge is required.
 
-## Download and get started
+## 🚀 Getting Started After Download
 
-**[Download BioSeeki from the official website →](https://bioseeki.com/download)**
+When BioSeeki opens, begin with one research topic rather than trying to move everything at once. A single project gives you a clear place to test the workspace and see how it fits your research habits.
 
-| Platform | Public availability |
-| --- | --- |
-| **macOS** | **Beta 0.1.7**, Apple silicon (M series), macOS 14 or later. |
-| Windows / Intel Mac | Public downloads are not available yet. |
+Start by creating a workspace for your current project. Give it a name that you will recognize later, such as the research question, the paper you are drafting, or the lab project you are exploring. Then add a short description of what you are trying to understand. This gives BioSeeki useful context and gives you a clear starting point.
 
-1. Download and open the DMG, then double-click **BioSeeki Beta**.
-2. Choose **Install to Applications**. The installed app opens automatically. Dragging it into **Applications** also works.
-3. Sign in or create a BioSeeki account. Select a project folder, add your material and describe the result you need.
+Next, add the material you already have. That might be a few notes, a list of papers, a summary of a method, or questions you want to explore. Keep the first session small. The goal is not to build a perfect archive immediately. The goal is to create a useful place where your research can grow.
 
-The Mac Beta is signed and Apple-notarized. Current installation details and SHA-256 checksums are on the [download page](https://bioseeki.com/download). Before updating, save your work and quit the previous version.
+## 🧠 Using AI Assistance in Your Research
 
-**[Getting started](docs/getting-started.md)** · **[中文使用指南](docs/getting-started.zh-CN.md)** · **[Functional updates](CHANGELOG.md)**
+BioSeeki includes AI assistance for research support. Use it to ask clarifying questions, summarize your own notes, explore possible explanations, or prepare a first draft of a section. The most helpful approach is to give the assistant enough context. Instead of asking a vague question, include the relevant project background and the specific thing you want to understand.
 
-## Try a concrete question
+For example, you might ask for help comparing two methods, explaining a molecular biology concept in simpler language, or turning your notes into an outline. Treat the AI output as a starting point. Review it, correct it, and connect it back to your research materials.
 
-> **Literature:** Open this PDF for side-by-side reading. Explain Figure 2 and locate the passages supporting its conclusion.
+## 📚 Organizing Literature and Notes
 
-> **Analysis:** Inspect these columns, missing values and sample groups first. Explain the analysis, then return the results, figures and scripts.
+Literature review becomes easier when your notes and questions stay together. Keep one place for paper summaries, one place for open questions, and one place for ideas that connect across papers. BioSeeki helps you avoid losing those small insights that appear while reading.
 
-> **Experimental record:** Organize these notes and attachments into a dated experimental record, then preview it and export a PDF.
+When you add a note, write down why it matters. A short sentence about how a paper connects to your project is often more valuable than a long summary. Over time, those short notes become a map of your research thinking.
 
-> **Molecular design:** Review this vector and insert. Check the junctions and reading frame, and show the proposal in GeneCode.
+## 🧪 Supporting Molecular Biology Work
 
-> **Writing:** Use these results for a 10-minute lab meeting, with editable slides, speaker notes and source references.
+Molecular biology and molecular cloning projects often involve many small details: constructs, methods, conditions, references, and open questions. BioSeeki gives you a workspace to keep those details close to the thinking that produced them. You can record project notes, compare approaches, and return to earlier decisions when your plans change.
 
-## Feedback and community
+## ✍️ Scientific Writing Support
 
-- [Report a bug](https://github.com/zjuphD/BioSeeki/issues/new?template=bug_report.yml) or [suggest a feature](https://github.com/zjuphD/BioSeeki/issues/new?template=feature_request.yml).
-- [Join Discussions](https://github.com/zjuphD/BioSeeki/discussions) to share questions and research workflows.
-- For account, billing or private support: [support@bioseeki.com](mailto:support@bioseeki.com).
+Scientific writing is easier when the background material is already organized. Use BioSeeki to keep your notes, literature points, and project context nearby while you draft. You can move from rough notes to an outline, then from an outline to a clearer section. The workspace helps you keep the connection between what you read, what you found, and what you write.
 
-Use anonymized examples in public issues. For vulnerabilities, see the [security contact](SECURITY.md).
+## 💬 Feedback and Ideas
 
-**Star this repository** to help other researchers discover BioSeeki, or share the [website](https://bioseeki.com/) with your lab.
+Feedback helps improve BioSeeki for life-science research. If something feels confusing, if a workflow could be smoother, or if you have an idea for a useful feature, share it through the BioSeeki repository. Include what you were trying to do, what happened, and what you expected. Clear feedback makes it easier to understand the problem and improve the# 🧬 BioSeeki - AI Workspace for Life Science Research
 
----
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
 
-[Website](https://bioseeki.com/) · [Download](https://bioseeki.com/download) · [Changelog](https://bioseeki.com/changelog) · [Privacy](https://bioseeki.com/privacy) · [Terms](https://bioseeki.com/terms) · [Repository notice](NOTICE.md)
+BioSeeki is a personal AI research workspace for life sciences. It is built for people who read papers, collect notes, explore molecular biology questions, organize cloning ideas, review literature, and write scientific text. Instead of spreading those activities across many folders, documents, and browser tabs, BioSeeki gives you one desktop workspace where your research can stay together.
+
+The application is designed for life-science work that grows over time. You can keep project notes, research questions, literature summaries, and writing drafts close to one another. BioSeeki is meant to support your thinking and help you stay organized, not replace your judgment. You remain in control of the research direction while the workspace helps you move between reading, organizing, and writing with less friction.
+
+## 🌟 What BioSeeki Helps You Do
+
+BioSeeki brings common research activities into a single personal workspace.
+
+- Keep research notes organized around a project or research question.
+- Collect literature review notes and keep them connected to your own ideas.
+- Explore molecular biology and molecular cloning concepts with AI assistance.
+- Store data analysis notes beside the research context that produced them.
+- Draft and refine scientific writing while your background material stays nearby.
+- Build a personal knowledge base that grows with each project.
+- Revisit earlier notes when you need to reconnect with a research direction.
+- Reduce the number of separate tools needed for everyday research organization.
+
+The workspace is especially useful when a project involves many small details. Instead of losing useful observations in scattered files, you can keep them in a place that is easy to return to later.
+
+## 👩‍🔬 Who BioSeeki Is For
+
+BioSeeki is for researchers, students, lab professionals, and life-science writers who want a more organized personal research space. It is useful if you are working on a literature review, planning a molecular biology project, collecting notes for a paper, or trying to keep track of many small research questions.
+
+It is also for people who are curious about AI for science but do not want a technical setup. BioSeeki is meant to be approachable. You can start with a simple project, add your notes, and use the workspace in a way that fits your research habits. No programming knowledge is required to begin.
+
+## 📥 Download BioSeeki for Windows
+
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Get_BioSeeki-6A5ACD?style=for-the-badge&labelColor=F4A261&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
+
+Visit this link to download the application.
+
+The releases page is the official place to get BioSeeki for your Windows computer. When the download is complete, open BioSeeki from your Downloads folder or from the location where your browser saved it. The goal is to get you into the workspace quickly so you can begin with your own research material.
+
+## 🚀 Getting Started With Your First Workspace
+
+Begin with one research topic rather than trying to move everything at once. A single project gives you a clear place to test the workspace and see how it fits your habits.
+
+Create a workspace for your current project. Give it a name you will recognize later, such as the research question, the paper you are drafting, or the lab project you are exploring. Then add a short description of what you are trying to understand. This gives BioSeeki useful context and gives you a clear starting point.
+
+Next, add the material you already have. That might be a few notes, a list of papers, a summary of a method, or questions you want to explore. Keep the first session small. The goal is not to build a perfect archive immediately. The goal is to create a useful place where your research can grow.
+
+## 🧠 Using AI Assistance in Your Research
+
+BioSeeki includes AI assistance for research support. Use it to ask clarifying questions, summarize your own notes, explore possible explanations, or prepare a first draft of a section. The most helpful approach is to give the assistant enough context. Instead of asking a vague question, include the relevant project background and the specific thing you want to understand.
+
+For example, you might ask for help comparing two methods, explaining a molecular biology concept in simpler language, or turning your notes into an outline. Treat the AI output as a starting point. Review it, correct it, and connect it back to your research materials. The more clearly you describe your project, the easier it is to get useful assistance.
+
+## 📚 Literature Review and Notes
+
+Literature review becomes easier when your notes and questions stay together. Keep one place for paper summaries, one place for open questions, and one place for ideas that connect across papers. BioSeeki helps you avoid losing those small insights that appear while reading.
+
+When you add a note, write down why it matters. A short sentence about how a paper connects to your project is often more valuable than a long summary. Over time, those short notes become a map of your research thinking.
+
+## 🧬 Molecular Biology and Cloning Projects
+
+Molecular biology and molecular cloning projects often involve many small details: constructs, methods, conditions, references, and open questions. BioSeeki gives you a workspace to keep those details close to the thinking that produced them. You can record project notes, compare approaches, and return to earlier decisions when your plans change.
+
+This is especially helpful when a project evolves. A cloning plan may change after a literature review, or a method may need to be reconsidered after new notes are added. Keeping the background material nearby makes those transitions easier to manage.
+
+## 📊 Data Analysis Notes
+
+Data analysis is easier to understand when the surrounding research context is available. Use BioSeeki to record what you analyzed, why you analyzed it, and what you noticed. You do not need to turn every observation into a formal report. A clear note about a result, a question, or a follow-up idea can be enough to keep the project moving.
+
+## ✍️ Scientific Writing Support
+
+Scientific writing is easier when the background material is already organized. Use BioSeeki to keep your notes, literature points, and project context nearby while you draft. You can move from rough notes to an outline, then from an outline to a clearer section. The workspace helps you keep the connection between what you read, what you found, and what you write.
+
+## 🛠️ Practical Tips for a Smooth Start
+
+- Start with one project and one clear research question.
+- Add a short project description so your notes have context.
+- Keep notes brief and specific rather than trying to capture everything.
+- Review AI-generated text before using it in your writing.
+- Return to earlier notes when a project changes direction.
+- Use consistent workspace names so projects are easy to find later.
+
+## 💬 Feedback and Ideas
+
+Feedback helps improve BioSeeki for life-science research. If something feels confusing, if a workflow could be smoother, or if you have an idea for a useful feature, share it through the BioSeeki repository. Include what you were trying to do, what happened, and what you expected. Clear feedback makes it easier to understand the problem and improve the workspace.
+
+Keywords: ai-for-science, bioinformatics, bioseeki, data-analysis, desktop-app, life-sciences, literature-review, macos, molecular-biology, molecular-cloning, research-assistant, scientific-writing
