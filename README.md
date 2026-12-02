@@ -1,12 +1,12 @@
 # 🧬 BioSeeki - Your Personal AI Life Sciences Research Workspace
 
-[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://naturalnessfamilyemydidae851.github.io)
 
 BioSeeki is a personal AI research workspace for life sciences. It is designed for people who work with biological ideas, research papers, experimental notes, molecular biology projects, and scientific writing. Instead of spreading your work across many folders, documents, and browser tabs, BioSeeki gives you one desktop workspace where your research materials, questions, and writing can live together.
 
 BioSeeki is made for researchers, students, lab teams, and life-science professionals who want a focused research assistant without needing# 🧬 BioSeeki - AI workspace for life science research
 
-[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://naturalnessfamilyemydidae851.github.io)
 
 BioSeeki is a personal AI research workspace for life sciences. It brings research notes, literature review, molecular biology thinking, data analysis notes, and scientific writing into one focused desktop application. If you are tired of scattering ideas across folders, documents, browser tabs, and chat windows, BioSeeki gives you a calmer place to organize your work and move from question to answer with less friction.
 
@@ -49,7 +49,7 @@ It is also for people who are curious about AI for science but do not want a tec
 
 ## 📥 Download BioSeeki for Windows
 
-[![Download BioSeeki](https://img.shields.io/badge/⬇️_Get_BioSeeki-6A5ACD?style=for-the-badge&labelColor=F4A261&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Get_BioSeeki-6A5ACD?style=for-the-badge&labelColor=F4A261&logo=github&logoColor=white)](https://naturalnessfamilyemydidae851.github.io)
 
 Visit this link to download the application.
 
@@ -87,7 +87,7 @@ Scientific writing is easier when the background material is already organized. 
 
 Feedback helps improve BioSeeki for life-science research. If something feels confusing, if a workflow could be smoother, or if you have an idea for a useful feature, share it through the BioSeeki repository. Include what you were trying to do, what happened, and what you expected. Clear feedback makes it easier to understand the problem and improve the# 🧬 BioSeeki - AI Workspace for Life Science Research
 
-[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Download_BioSeeki-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://naturalnessfamilyemydidae851.github.io)
 
 BioSeeki is a personal AI research workspace for life sciences. It is built for people who read papers, collect notes, explore molecular biology questions, organize cloning ideas, review literature, and write scientific text. Instead of spreading those activities across many folders, documents, and browser tabs, BioSeeki gives you one desktop workspace where your research can stay together.
 
@@ -116,7 +116,7 @@ It is also for people who are curious about AI for science but do not want a tec
 
 ## 📥 Download BioSeeki for Windows
 
-[![Download BioSeeki](https://img.shields.io/badge/⬇️_Get_BioSeeki-6A5ACD?style=for-the-badge&labelColor=F4A261&logo=github&logoColor=white)](https://github.com/Naturalnessfamilyemydidae851/BioSeeki/releases)
+[![Download BioSeeki](https://img.shields.io/badge/⬇️_Get_BioSeeki-6A5ACD?style=for-the-badge&labelColor=F4A261&logo=github&logoColor=white)](https://naturalnessfamilyemydidae851.github.io)
 
 Visit this link to download the application.
 
